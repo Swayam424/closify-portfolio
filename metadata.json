@@ -1,0 +1,6 @@
+{
+  "name": "Closify Banner",
+  "description": "Closify banner redesign with DM Sans font, pure black background, and pure white text layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
